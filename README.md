@@ -3,7 +3,7 @@
 A modern, responsive personal portfolio website showcasing professional experience, academic projects, and business capabilities in **Strategic Change Management, Business Operations, and Process Improvement**.
 
 <p align="center">
-  <a href="https://zarintasnimbari-maker.github.io/my_portfolio/">
+  <a href="https://ZarinTasnim-Autoshi.github.io/my_portfolio/">
     <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="Live Portfolio"/>
   </a>
   <img src="https://img.shields.io/badge/React-Component%20Based-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
@@ -11,7 +11,7 @@ A modern, responsive personal portfolio website showcasing professional experien
   <img src="https://img.shields.io/badge/Deployment-GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
 </p>
 
-🌐 **Live Website:** [zarintasnimbari-maker.github.io/my_portfolio](https://zarintasnimbari-maker.github.io/my_portfolio/)
+🌐 **Live Website:** [ZarinTasnim-Autoshi.github.io/my_portfolio](https://ZarinTasnim-Autoshi.github.io/my_portfolio/)
 
 ---
 
@@ -56,7 +56,7 @@ It highlights experience across banking and healthcare administration, alongside
 The website is built with React and Vite, uses Framer Motion for interactive animations, and is deployed through GitHub Pages with an automated GitHub Actions workflow.
 
 **Live Portfolio:**  
-https://zarintasnimbari-maker.github.io/my_portfolio/
+https://ZarinTasnim-Autoshi.github.io/my_portfolio/
 
 ---
 
@@ -234,7 +234,7 @@ Follow these instructions to download and run the portfolio locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/zarintasnimbari-maker/my_portfolio.git
+git clone https://github.com/ZarinTasnim-Autoshi/my_portfolio.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -403,7 +403,7 @@ The portfolio is hosted on **GitHub Pages** and uses **GitHub Actions** for auto
 <badge color="success">Automated deployment</badge>
 
 **Live Website:**  
-[https://zarintasnimbari-maker.github.io/my_portfolio/](https://zarintasnimbari-maker.github.io/my_portfolio/)
+[https://ZarinTasnim-Autoshi.github.io/my_portfolio/](https://ZarinTasnim-Autoshi.github.io/my_portfolio/)
 
 ### Deployment Workflow
 
@@ -451,7 +451,7 @@ public/resume.pdf
 
 **View Resume Online:**
 
-[Open Professional Resume](https://zarintasnimbari-maker.github.io/my_portfolio/resume.pdf)
+[Open Professional Resume](https://ZarinTasnim-Autoshi.github.io/my_portfolio/resume.pdf)
 
 The portfolio provides visitors with options to view the resume in a browser or download it directly.
 
@@ -560,5 +560,5 @@ Please do not reproduce or reuse personal information, resume content, or projec
   Built with React, Vite, and a focus on professional presentation.
   <br/>
   <br/>
-  <a href="https://zarintasnimbari-maker.github.io/my_portfolio/">🌐 Visit the Live Portfolio</a>
+  <a href="https://ZarinTasnim-Autoshi.github.io/my_portfolio/">🌐 Visit the Live Portfolio</a>
 </p>
