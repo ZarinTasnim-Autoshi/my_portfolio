@@ -160,7 +160,13 @@ function App() {
               <a href="#experience" className="button-primary">
                 Explore My Experience <ArrowRight size={17} />
               </a>
-              <a href="/resume.pdf" className="button-outline" target="_blank" rel="noreferrer">
+              <a
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
+                className="button-outline"
+                target="_blank"
+                rel="noopener noreferrer"
+                download="Zarin_Tasnim_Autoshi_Resume.pdf"
+              >
                 <FileText size={17} /> View Resume
               </a>
             </div>
