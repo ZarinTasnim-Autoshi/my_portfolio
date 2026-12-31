@@ -165,9 +165,15 @@ function App() {
                 className="button-outline"
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Zarin_Tasnim_Autoshi_Resume.pdf"
               >
                 <FileText size={17} /> View Resume
+              </a>
+              <a
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
+                className="button-outline"
+                download="Zarin_Tasnim_Autoshi_Resume.pdf"
+              >
+                <ArrowDown size={17} /> Download Resume
               </a>
             </div>
 
