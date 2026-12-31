@@ -392,6 +392,13 @@ function App() {
                 <p>2019</p>
               </div>
             </div>
+            <div>
+              <GraduationCap />
+              <div>
+                <h4>Head Proctoring Volunteer</h4>
+                <p>Trent University, Durham Campus · 2025 – 2026</p>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -419,7 +426,10 @@ function App() {
                 </a>
               </div>
               <p className="contact-location">
-                <MapPin size={15} /> Toronto, Ontario, Canada
+                <MapPin size={15} /> Toronto, Ontario, Canada · Canadian PR
+              </p>
+              <p className="contact-location">
+                <Globe size={15} /> Languages: English, Hindi, Bengali
               </p>
             </Reveal>
           </div>
